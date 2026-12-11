@@ -2370,6 +2370,7 @@
   "porsche/panamera-4-e-hybrid": "porsche/panamera",
   "porsche/panamera-4e": "porsche/panamera",
   "porsche/taycan-4s": "porsche/taycan",
+  "proton/s70-flagship-x": "proton/s70",
   "proton/x50-flagship": "proton/x50-2020",
   "ralliart/mitsibushi": "mitsubishi/lancer",
   "ram/1500-big-horn": "ram/1500",
@@ -23329,6 +23330,10 @@
   "proton/persona": {
    "bytes": 36642,
    "tint": "#4B4D50"
+  },
+  "proton/s70": {
+   "bytes": 28932,
+   "tint": "#B4B4B4"
   },
   "proton/saga": {
    "bytes": 33290,
