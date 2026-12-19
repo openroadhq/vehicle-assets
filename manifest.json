@@ -2697,6 +2697,7 @@
   "tesla/x": "tesla/model-x",
   "tesla/y": "tesla/model-y",
   "tesla/y-performance": "tesla/model-y",
+  "tir/daf": "daf/xf",
   "toyota-camery/sedan-le": "toyota/camry-le-2012",
   "toyota-yaris-ativ/sedan-smart": "toyota/yaris-ativ-2022",
   "toyota/23-camry-v6": "toyota/camry",
@@ -2930,6 +2931,7 @@
   "triumph/speed-triple": "triumph/speed-triple-1200-rs",
   "triumph/tiger-800-sport-tour-red": "triumph/tiger-sport-800",
   "triumph/trident": "triumph/trident-660",
+  "trucker/daf": "daf/xf",
   "tsuru/iii-gs2": "nissan/tsuru",
   "tugella/geely": "geely/tugella",
   "v1-plus/ikco-tara": "iran-khodro/tara",
@@ -16115,6 +16117,10 @@
    "bytes": 24370,
    "tint": "#ACADAE"
   },
+  "daf/xf": {
+   "bytes": 39102,
+   "tint": "#B4B4B4"
+  },
   "daihatsu/charade": {
    "bytes": 26296,
    "tint": "#B4B4B4"
@@ -19622,6 +19628,10 @@
   "kia/venga": {
    "bytes": 37908,
    "tint": "#635B55"
+  },
+  "kmc/sr3": {
+   "bytes": 35582,
+   "tint": "#B4B4B4"
   },
   "koenigsegg/agera": {
    "bytes": 22664,
