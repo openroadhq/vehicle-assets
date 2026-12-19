@@ -512,6 +512,7 @@
   "bmw/f10": "bmw/5-series-2010",
   "bmw/f10-550i": "bmw/5-series",
   "bmw/f10-exclusive": "bmw/5-series-2010",
+  "bmw/f11": "bmw/5-series-touring-2010",
   "bmw/f20": "bmw/1-series",
   "bmw/f22-m235i": "bmw/m2",
   "bmw/f30": "bmw/3-series",
@@ -4182,6 +4183,12 @@
    [
     2024,
     "bmw/5-series"
+   ]
+  ],
+  "bmw/5-series-touring": [
+   [
+    2010,
+    "bmw/5-series-touring-2010"
    ]
   ],
   "bmw/6-series": [
@@ -14509,6 +14516,10 @@
    "bytes": 28558,
    "tint": "#ADADAF"
   },
+  "bmw/5-series-touring-2010": {
+   "bytes": 29296,
+   "tint": "#B4B4B4"
+  },
   "bmw/6-series-1977": {
    "bytes": 26756,
    "tint": "#919293"
@@ -17519,6 +17530,10 @@
   },
   "geely/okavango": {
    "bytes": 35484,
+   "tint": "#B4B4B4"
+  },
+  "geely/starray-em-i": {
+   "bytes": 32528,
    "tint": "#B4B4B4"
   },
   "geely/tugella": {
@@ -23784,6 +23799,10 @@
   "seat/alhambra": {
    "bytes": 31710,
    "tint": "#CCCED0"
+  },
+  "seat/arona": {
+   "bytes": 37220,
+   "tint": "#B4B4B4"
   },
   "seat/arosa": {
    "bytes": 26412,
