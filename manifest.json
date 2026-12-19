@@ -2069,6 +2069,7 @@
   "mg/5-standard": "mg/5",
   "mg/b": "mg/mgb",
   "mg/mg-tf": "mg/tf-2002",
+  "mg/mg4-urban-premium": "mg/mg4-urban",
   "mia/mio-sporty": "yamaha/mio-sporty",
   "mini/2023-john-cooper-works": "mini/cooper",
   "mini/aceman": "mini/aceman-2024",
@@ -2291,6 +2292,7 @@
   "opel/grandland-x": "opel/grandland-2024",
   "opel/mokka-18": "opel/mokka",
   "pagani/huayra-r": "pagani/huayra",
+  "perodua/1-0-x": "perodua/axia",
   "perodua/myvi-se-1-5": "perodua/myvi",
   "peugeot/106-phii": "peugeot/106",
   "peugeot/106-xn": "peugeot/106",
@@ -2451,6 +2453,7 @@
   "renault/sandero-privilege": "renault/sandero",
   "renault/triber": "renault/triber-2019",
   "renault/twingo-1": "renault/twingo",
+  "royal-enfield/super-meteor-650-astral": "royal-enfield/super-meteor-650",
   "saab/9-3-1-9tid": "saab/9-3",
   "saab/9-3-vector": "saab/9-3",
   "saab/9-3-vector-cabriolet": "saab/9-3-cabriolet-2004",
@@ -2934,6 +2937,7 @@
   "trucker/daf": "daf/xf",
   "tsuru/iii-gs2": "nissan/tsuru",
   "tugella/geely": "geely/tugella",
+  "tvs/rr310": "tvs/apache-rr-310",
   "v1-plus/ikco-tara": "iran-khodro/tara",
   "vauxhall/astra": "opel/astra",
   "vauxhall/astra-plug-in-hybrid": "opel/astra",
@@ -21633,6 +21637,10 @@
    "bytes": 35522,
    "tint": "#2C2E2F"
   },
+  "mg/mg4-urban": {
+   "bytes": 30038,
+   "tint": "#B4B4B4"
+  },
   "mg/mgb-1962": {
    "bytes": 29224,
    "tint": "#09301C"
@@ -22709,6 +22717,10 @@
    "bytes": 25588,
    "tint": "#A9AAAD"
   },
+  "perodua/axia": {
+   "bytes": 32870,
+   "tint": "#B4B4B4"
+  },
   "perodua/kelisa": {
    "bytes": 27998,
    "tint": "#B4B4B4"
@@ -23593,6 +23605,10 @@
    "bytes": 99272,
    "tint": "#2C2D30"
   },
+  "royal-enfield/super-meteor-650": {
+   "bytes": 74596,
+   "tint": "#B4B4B4"
+  },
   "ruf/ctr-yellowbird-1987": {
    "bytes": 35148,
    "tint": "#D2AA2C"
@@ -24233,6 +24249,10 @@
    "bytes": 31184,
    "tint": "#4D4E51"
   },
+  "suzuki/nex-110": {
+   "bytes": 57218,
+   "tint": "#B4B4B4"
+  },
   "suzuki/raider-150-fi": {
    "bytes": 78726,
    "tint": "#B4B4B4"
@@ -24872,6 +24892,10 @@
   "tvr/tuscan-1999": {
    "bytes": 34398,
    "tint": "#093375"
+  },
+  "tvs/apache-rr-310": {
+   "bytes": 78374,
+   "tint": "#B4B4B4"
   },
   "vauxhall/adam": {
    "bytes": 38630,
