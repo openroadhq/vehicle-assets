@@ -72,6 +72,7 @@
   "alfa-romeo/mito-distinctive": "alfa-romeo/mito",
   "alfa-romeo/mito-turismo": "alfa-romeo/mito",
   "alfa-romeo/mito-veloce": "alfa-romeo/mito",
+  "amtrak/train": "amtrak-train-2026",
   "angwatt/t1-max-sport": "angwatt/t1-max",
   "aprilia/rsv4": "aprilia/rsv4-factory",
   "aston-martin/dbs-superleggera": "aston-martin/dbs",
@@ -3521,6 +3522,12 @@
    [
     2017,
     "alpine/a110-2017"
+   ]
+  ],
+  "amtrak-train": [
+   [
+    2026,
+    "amtrak-train-2026"
    ]
   ],
   "ariel/atom": [
@@ -13753,6 +13760,10 @@
   "amc/eagle": {
    "bytes": 27708,
    "tint": "#2A2C2C"
+  },
+  "amtrak-train-2026": {
+   "bytes": 367506,
+   "tint": "#B4B4B4"
   },
   "angwatt/t1-max": {
    "bytes": 32120,
