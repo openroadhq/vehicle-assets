@@ -2653,6 +2653,7 @@
   "suzuki/baleno-elegance": "suzuki/baleno",
   "suzuki/baleno-glx": "suzuki/baleno",
   "suzuki/baleno-zeta": "suzuki/baleno",
+  "suzuki/fronx-alpha": "suzuki/fronx",
   "suzuki/gsx-s1000f": "suzuki/gsx-s1000",
   "suzuki/hatch-sport": "suzuki/swift-sport-2017",
   "suzuki/hayabusa-1340cc": "suzuki/hayabusa",
@@ -24267,6 +24268,10 @@
   "suzuki/dzire": {
    "bytes": 40420,
    "tint": "#10376A"
+  },
+  "suzuki/fronx": {
+   "bytes": 36018,
+   "tint": "#B4B4B4"
   },
   "suzuki/grand-vitara": {
    "bytes": 34750,
